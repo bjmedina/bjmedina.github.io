@@ -82,4 +82,37 @@ document.addEventListener('DOMContentLoaded', function () {
     } catch (_) { /* leave the default */ }
   }
 
+  // Mouse-repelled layered title — shadows push away from cursor, settle back.
+  var heroTitle = document.getElementById('heroTitle');
+  if (heroTitle && !prefersReduced) {
+    var REST_X = 3, REST_Y = 3;
+    var targetX = REST_X, targetY = REST_Y;
+    var curX = REST_X, curY = REST_Y;
+
+    window.addEventListener('mousemove', function (e) {
+      var rect = heroTitle.getBoundingClientRect();
+      var cx = rect.left + rect.width / 2;
+      var cy = rect.top + rect.height / 2;
+      var dx = e.clientX - cx;
+      var dy = e.clientY - cy;
+      var dist = Math.max(Math.hypot(dx, dy), 1);
+      var maxPush = 7;                         // dialed back from 14
+      var falloff = Math.max(0, 1 - dist / 700);
+      targetX = -(dx / dist) * maxPush * falloff + REST_X * (1 - falloff);
+      targetY = -(dy / dist) * maxPush * falloff + REST_Y * (1 - falloff);
+    }, { passive: true });
+
+    window.addEventListener('mouseleave', function () {
+      targetX = REST_X; targetY = REST_Y;
+    });
+
+    (function tick() {
+      curX += (targetX - curX) * 0.12;
+      curY += (targetY - curY) * 0.12;
+      heroTitle.style.setProperty('--mx', curX.toFixed(2) + 'px');
+      heroTitle.style.setProperty('--my', curY.toFixed(2) + 'px');
+      requestAnimationFrame(tick);
+    })();
+  }
+
 });
