@@ -9,7 +9,7 @@ $base-font-size:    16px !default;
 $base-font-weight:  400 !default;
 $emph-font-weight:  700 !default;
 $title-font-weight: 700 !default;
-$nav-font-size:     0.9rem !default;
+$nav-font-size:     1.35rem !default;
 
 $unit-spacing:      16px !default;
 
@@ -152,6 +152,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .hero-image {
   width: 100%;
+  max-width: 260px;
   aspect-ratio: 4 / 5;
   background: linear-gradient(145deg, #c5b696, #4a5a45);
   display: block;
