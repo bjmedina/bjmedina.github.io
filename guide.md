@@ -60,7 +60,7 @@ guide: true
     if (items.length === 0) return;
 
     var map = L.map(mapEl, { scrollWheelZoom: false });
-    L.tileLayer('https://api.maptiler.com/maps/dataviz-light/{z}/{x}/{y}{r}.png?key={{ site.maptiler_key }}', {
+    L.tileLayer('https://api.maptiler.com/maps/bright-v2/{z}/{x}/{y}{r}.png?key={{ site.maptiler_key }}', {
       attribution: '&copy; <a href="https://www.maptiler.com/copyright/">MapTiler</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
       maxZoom: 19,
       tileSize: 512,
