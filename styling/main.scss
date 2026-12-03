@@ -365,6 +365,20 @@ a.pub-title { text-decoration: underline; text-underline-offset: 2px; }
   .who   { color: $dim-color; font-size: 0.9rem; }
   .who strong { color: $text-color; }
   .note  { color: $dim-color; font-size: 0.85rem; font-style: italic; margin-top: 0.25rem; }
+
+  .refs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: 0.5rem;
+
+    a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      color: $text-color;
+      font-size: 0.9rem;
+    }
+  }
 }
 
 /**
