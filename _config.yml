@@ -15,6 +15,10 @@ socials:
     github: bjmedina
     linkedin: bjmedina
 
+# maptiler key is safe to expose client-side because the key is scoped to
+# the Allowed HTTP Origins set in the maptiler dashboard.
+maptiler_key: 0zbfqsna0rUAl7W0Ncye
+
 collections:
     publications:
         output: true

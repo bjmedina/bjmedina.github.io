@@ -60,9 +60,12 @@ guide: true
     if (items.length === 0) return;
 
     var map = L.map(mapEl, { scrollWheelZoom: false });
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>, &copy; <a href="https://carto.com/attributions">CARTO</a>',
-      maxZoom: 19
+    L.tileLayer('https://api.maptiler.com/maps/dataviz-light/{z}/{x}/{y}{r}.png?key={{ site.maptiler_key }}', {
+      attribution: '&copy; <a href="https://www.maptiler.com/copyright/">MapTiler</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
+      maxZoom: 19,
+      tileSize: 512,
+      zoomOffset: -1,
+      crossOrigin: true
     }).addTo(map);
 
     var markers = [];
