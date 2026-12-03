@@ -40,16 +40,4 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // Rotating footer note — pick a random one per page load
-  var footerNote = document.getElementById('footer-note');
-  if (footerNote && footerNote.dataset.notes) {
-    try {
-      var notes = JSON.parse(footerNote.dataset.notes);
-      if (Array.isArray(notes) && notes.length) {
-        var pick = notes[Math.floor(Math.random() * notes.length)];
-        footerNote.textContent = pick;
-      }
-    } catch (_) { /* leave the default */ }
-  }
-
 });
