@@ -6,9 +6,9 @@ permalink: /about/
 
 <div class="page-wrap about-layout">
 
-  <div class="about-text">
+<div class="about-text">
 
-    <h1 class="sec">About</h1>
+<h1 class="sec">About</h1>
 
 <div class="intro-text" markdown="1">
 My name is Bryan Medina (he/him) and I'm a postdoctoral fellow at the [Basis Research Institute](https://www.basis.ai), where I'm a member of the Collaborative Intelligent Systems (CIS) team.
@@ -28,10 +28,10 @@ Aside from research, I find much joy in giving back to my community. As an Afro-
 
 </div>
 
-  </div>
+</div>
 
-  <aside class="about-sidebar">
-    <img class="about-portrait" src="/images/bryan_pixelated.webp" alt="bryan j. medina, pixelated">
-  </aside>
+<aside class="about-sidebar">
+<img class="about-portrait" src="/images/bryan_pixelated.webp" alt="bryan j. medina, pixelated">
+</aside>
 
 </div>
