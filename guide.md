@@ -9,6 +9,8 @@ guide: true
 
 <h1 class="sec">Guide</h1>
 
+<p class="section-note">These coffee shops either I like a lot, or got me through my Ph.D.</p>
+
 <div id="guide-map"></div>
 
 {%- assign places = site.data.places -%}
