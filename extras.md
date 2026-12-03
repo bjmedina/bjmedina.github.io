@@ -2,7 +2,6 @@
 layout: default
 title: extras
 permalink: /extras/
-categories: Experience
 ---
 
 <div class="page-wrap">
@@ -12,12 +11,14 @@ categories: Experience
 <h3 class="sub">Cool stuff with me in it</h3>
 
 <ul class="art-list">
-  {%- for post in site.categories.Academic -%}
+{% for post in site.posts %}
+  {% if post.categories contains "Academic" %}
   <li>
-    <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
   </li>
-  {%- endfor -%}
+  {% endif %}
+{% endfor %}
 </ul>
 
 </div>
