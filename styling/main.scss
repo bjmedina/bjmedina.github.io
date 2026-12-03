@@ -231,16 +231,24 @@ h3.sub {
   grid-template-columns: 240px 1fr;
   gap: 3rem;
   align-items: start;
-  margin: 0 0 2rem;
+  margin: 0 0 3rem;
   max-width: none;
 
   @include media-query($on-palm) {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
-
-  p { max-width: 36rem; font-size: 1rem; line-height: 1.6; margin: 0 0 1rem; }
 }
+
+.intro-text {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  max-width: 36rem;
+
+  p { font-size: inherit; line-height: inherit; max-width: none; margin: 0; }
+  a { text-decoration: underline; text-underline-offset: 3px; }
+}
+
 .intro img.portrait {
   width: 100%;
   height: auto;
@@ -256,10 +264,24 @@ h3.sub {
   }
 }
 
-/* prose */
-.content-narrow p, .content-narrow {
+/**
+ * prose — block of stacked paragraphs with comfortable reading rhythm
+ */
+.prose {
   max-width: 42rem;
+
+  p {
+    font-size: 1rem;
+    line-height: 1.65;
+    max-width: none;
+    margin: 0 0 1.25rem;
+  }
+  p:last-child { margin-bottom: 0; }
+  a { text-decoration: underline; text-underline-offset: 3px; }
+  strong { font-weight: 700; }
 }
+
+/* content-narrow — just a max-width container (used elsewhere) */
 .content-narrow a {
   text-decoration: underline;
   text-underline-offset: 3px;
