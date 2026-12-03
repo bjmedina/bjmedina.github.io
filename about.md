@@ -31,7 +31,7 @@ Aside from research, I find much joy in giving back to my community. As an Afro-
 </div>
 
 <aside class="about-sidebar">
-<img class="about-portrait" src="/images/bryan_pixelated.webp" alt="bryan j. medina, pixelated">
+<img class="about-portrait" src="/images/bryan_ladder.png" alt="bryan j. medina — resolution ladder">
 </aside>
 
 </div>
