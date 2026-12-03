@@ -24,6 +24,13 @@ collections:
         output: true
         permalink: /:collection/:name
 
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
 # Build settings
 markdown: kramdown
 # theme: minima

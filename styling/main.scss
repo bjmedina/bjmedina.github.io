@@ -224,6 +224,19 @@ h3.sub {
 .content-list-header { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: $dim-color; margin: 2rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid $text-color; }
 
 /**
+ * individual post page — title + date + prose
+ */
+.post-content {
+  .sec { margin-bottom: 0.5rem; }
+}
+.post-date {
+  display: block;
+  color: $dim-color;
+  font-size: 0.9rem;
+  margin: 0 0 2rem;
+}
+
+/**
  * about page — text on the left, portrait column on the right
  */
 .about-layout {
