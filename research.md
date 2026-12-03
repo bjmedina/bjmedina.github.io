@@ -4,18 +4,20 @@ title: research
 permalink: /research/
 ---
 
+<div class="page-wrap">
+
 {% assign sorted = site.publications | sort: "date" | reverse %}
 
-<div class="content-narrow content-block">
-  <h2 class="sec">papers</h2>
-  {%- for pub in sorted -%}
-    {%- if pub.paper -%}{% include pub_entry.html pub=pub %}{%- endif -%}
-  {%- endfor -%}
-</div>
+<h1 class="sec">Research</h1>
 
-<div class="content-narrow content-block">
-  <h2 class="sec">presentations</h2>
-  {%- for pub in sorted -%}
-    {%- if pub.presentation -%}{% include pub_entry.html pub=pub %}{%- endif -%}
-  {%- endfor -%}
+<h3 class="sub">Papers</h3>
+{%- for pub in sorted -%}
+  {%- if pub.paper -%}{% include pub_entry.html pub=pub %}{%- endif -%}
+{%- endfor -%}
+
+<h3 class="sub">Presentations</h3>
+{%- for pub in sorted -%}
+  {%- if pub.presentation -%}{% include pub_entry.html pub=pub %}{%- endif -%}
+{%- endfor -%}
+
 </div>

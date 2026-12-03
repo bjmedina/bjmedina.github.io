@@ -4,16 +4,14 @@ title: art
 permalink: /art/
 ---
 
-<!-- MUSIC -->
+<div class="page-wrap">
+
+<h1 class="sec">Art</h1>
+
 <section id="music" class="art-section">
-  <div class="content-narrow content-block">
-    <h2 class="sec">music</h2>
-    <p class="art-blurb">music is a huge vehicle for self expression and connection (both to myself and with others). i didn't do it for a long time, and i'm happy to be back at it, with such a vibrant community.</p>
-    <p class="section-note">specific spots in longer videos where i'm featured, below.</p>
-  </div>
+  <h3 class="sub">Music</h3>
 
   {%- if site.data.sax_clips and site.data.sax_clips.size > 0 -%}
-  <div class="content-narrow content-block">
 
     {%- assign gigs = site.data.sax_clips | sort: "date" | reverse -%}
 
@@ -57,36 +55,31 @@ permalink: /art/
     </div>
     {%- endfor -%}
 
-  </div>
   {%- endif -%}
 </section>
 
-<!-- RADIO -->
 <section id="radio" class="art-section">
-  <div class="content-narrow content-block">
-    <h3 class="sub">radio · brain waves on wmbr</h3>
-    <ul class="art-list">
-      {%- for post in site.categories.music -%}
-      <li>
-        <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-        <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
-      </li>
-      {%- endfor -%}
-    </ul>
-  </div>
+  <h3 class="sub">Radio · Brain Waves on WMBR</h3>
+  <ul class="art-list">
+    {%- for post in site.categories.music -%}
+    <li>
+      <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+      <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
+    </li>
+    {%- endfor -%}
+  </ul>
 </section>
 
-<!-- WRITING -->
 <section id="writing" class="art-section">
-  <div class="content-narrow content-block">
-    <h3 class="sub">writing</h3>
-    <ul class="art-list">
-      {%- for post in site.categories.Personal -%}
-      <li>
-        <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-        <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
-      </li>
-      {%- endfor -%}
-    </ul>
-  </div>
+  <h3 class="sub">Writing</h3>
+  <ul class="art-list">
+    {%- for post in site.categories.Personal -%}
+    <li>
+      <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+      <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
+    </li>
+    {%- endfor -%}
+  </ul>
 </section>
+
+</div>

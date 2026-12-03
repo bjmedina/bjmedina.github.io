@@ -3,6 +3,10 @@ layout: default
 permalink: /
 ---
 
-<div class="content-narrow content-block hero">
-  <img class="hero-brain" src="/images/music_brain.png" alt="music in the brain">
-</div>
+<section class="hero">
+  <div class="hero-image"></div>
+  <div class="hero-text">
+    <p>Postdoctoral fellow @ <a href="https://www.basis.ai">Basis</a>.</p>
+    <p>Alto saxophonist.</p>
+  </div>
+</section>

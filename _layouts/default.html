@@ -8,24 +8,22 @@
     {%- include header.html -%}
 
     <main class="page-content" aria-label="Content">
-      <div class="wrapper">
-
-        {{ content }}
-
-      </div>
+      {{ content }}
     </main>
 
-    {%- if site.data.footer_notes and site.data.footer_notes.size > 0 -%}
     <footer class="site-footer">
       <div class="wrapper">
+        <span>© {{ 'now' | date: '%Y' }}</span>
+        {%- if site.data.footer_notes and site.data.footer_notes.size > 0 -%}
         <span
           class="footer-note"
           id="footer-note"
           data-notes='{{ site.data.footer_notes | jsonify }}'
         >{{ site.data.footer_notes | first }}</span>
+        {%- endif -%}
+        <span>last updated · {{ site.time | date: "%b %Y" | downcase }}</span>
       </div>
     </footer>
-    {%- endif -%}
 
 </body>
 

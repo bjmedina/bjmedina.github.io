@@ -1,12 +1,7 @@
 <header class="site-header">
-
-  <div class="wrapper">
-
-    <div class="site-heading">
-      <span class="site-title" id="heroTitle">{{ site.title | downcase }}</span>
-    </div>
-
-    <nav class="site-nav">
+  <div class="topbar-inner wrapper">
+    <a href="/" class="brand">{{ site.title | downcase }}</a>
+    <nav class="topnav">
       {% for item in site.data.navbar %}
         <a href="{{ item.link }}"{% if page.url == item.link %} class="on"{% endif %}>{{ item.name }}</a>
       {% endfor %}
@@ -15,7 +10,5 @@
       <a href="https://twitter.com/{{ site.socials.twitter }}" class="socials fab fa-twitter" target="_blank" title="twitter"></a>
       <a href="https://linkedin.com/in/{{ site.socials.linkedin }}" class="socials fab fa-linkedin" target="_blank" title="linkedin"></a>
     </nav>
-
   </div>
-
 </header>

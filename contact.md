@@ -4,14 +4,17 @@ title: Contact
 permalink: /contact/
 ---
 
-{:.content-narrow .content-block}
-If you'd like to reach out to me, please email me at:
+<div class="page-wrap">
 
-{:.content-narrow .content-block}
+<h1 class="sec">Contact</h1>
+
+<div class="content-narrow content-block" markdown="1">
+
 - bjmedina(at)proton(dot)me *(preferred)*
-
-{:.content-narrow .content-block}
 - bj(lastname)(at)mit(dot)edu
 
-{:.content-narrow .content-block}
-or reach out to me on any of my social media (linked above).
+Or on any of the socials linked above.
+
+</div>
+
+</div>
