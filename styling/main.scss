@@ -141,7 +141,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   gap: 3rem;
   align-items: start;
   padding: 4rem 2rem 6rem;
-  max-width: 1300px;
+  max-width: $content-width;
   margin: 0 auto;
 
   @include media-query($on-palm) {
