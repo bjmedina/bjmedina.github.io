@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // Mouse-repelled layered title — shadows push away from cursor, settle back.
   var heroTitle = document.getElementById('heroTitle');
   if (heroTitle && !prefersReduced) {
-    var REST_X = 3, REST_Y = 3;
+    var REST_X = 1, REST_Y = 1;
     var targetX = REST_X, targetY = REST_Y;
     var curX = REST_X, curY = REST_Y;
 
@@ -96,8 +96,8 @@ document.addEventListener('DOMContentLoaded', function () {
       var dx = e.clientX - cx;
       var dy = e.clientY - cy;
       var dist = Math.max(Math.hypot(dx, dy), 1);
-      var maxPush = 7;                         // dialed back from 14
-      var falloff = Math.max(0, 1 - dist / 700);
+      var maxPush = 3;                         // scaled down for small corner title
+      var falloff = Math.max(0, 1 - dist / 400);
       targetX = -(dx / dist) * maxPush * falloff + REST_X * (1 - falloff);
       targetY = -(dy / dist) * maxPush * falloff + REST_Y * (1 - falloff);
     }, { passive: true });
