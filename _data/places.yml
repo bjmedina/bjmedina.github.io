@@ -207,3 +207,11 @@
   city: Cambridge
   lat: 42.3602168
   lon: -71.11006
+
+- name: ONGGI
+  type: cafe
+  city: Portland, ME
+  lat: 43.6753
+  lon: -70.2538
+  rating: 5
+  note: my favorite place ever.
