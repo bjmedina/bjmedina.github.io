@@ -11,7 +11,7 @@ guide: true
 
 <a class="eats-xlink" href="/recipes/">
   <span class="eats-xlink-label">Recipes &rarr;</span>
-  <span class="eats-xlink-sub">a little cookbook on a separate page</span>
+  <span class="eats-xlink-sub">for my friends who ask for them</span>
 </a>
 
 <h3 class="sub">Coffee shops</h3>
