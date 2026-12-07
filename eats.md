@@ -9,7 +9,40 @@ guide: true
 
 <h1 class="sec">Eats</h1>
 
-<details class="eats-section" open>
+<details class="eats-section">
+<summary>Recipes</summary>
+
+{%- for r in site.data.recipes -%}
+<details class="recipe" id="{{ r.slug }}">
+  <summary>
+    <span class="recipe-head">
+      <span class="recipe-title">{{ r.title }}</span>
+      {%- if r.serves %}<span class="recipe-serves">{{ r.serves }}</span>{% endif -%}
+    </span>
+  </summary>
+  <div class="recipe-body">
+    <div class="recipe-ingredients">
+      {%- for grp in r.ingredients -%}
+      <h4 class="ing-heading">{{ grp.heading }}</h4>
+      <ul>
+        {%- for item in grp.items -%}
+        <li>{{ item }}</li>
+        {%- endfor -%}
+      </ul>
+      {%- endfor -%}
+    </div>
+    <ol class="recipe-steps">
+      {%- for step in r.steps -%}
+      <li>{{ step }}</li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</details>
+{%- endfor -%}
+
+</details>
+
+<details class="eats-section">
 <summary>Coffee shops</summary>
 
 <p class="section-note">These either I like a lot, or got me through my Ph.D.</p>
@@ -51,39 +84,6 @@ guide: true
     {%- endif -%}
   {%- endfor -%}
 </ul>
-{%- endfor -%}
-
-</details>
-
-<details class="eats-section">
-<summary>Recipes</summary>
-
-{%- for r in site.data.recipes -%}
-<details class="recipe" id="{{ r.slug }}">
-  <summary>
-    <span class="recipe-head">
-      <span class="recipe-title">{{ r.title }}</span>
-      {%- if r.serves %}<span class="recipe-serves">{{ r.serves }}</span>{% endif -%}
-    </span>
-  </summary>
-  <div class="recipe-body">
-    <div class="recipe-ingredients">
-      {%- for grp in r.ingredients -%}
-      <h4 class="ing-heading">{{ grp.heading }}</h4>
-      <ul>
-        {%- for item in grp.items -%}
-        <li>{{ item }}</li>
-        {%- endfor -%}
-      </ul>
-      {%- endfor -%}
-    </div>
-    <ol class="recipe-steps">
-      {%- for step in r.steps -%}
-      <li>{{ step }}</li>
-      {%- endfor -%}
-    </ol>
-  </div>
-</details>
 {%- endfor -%}
 
 </details>
