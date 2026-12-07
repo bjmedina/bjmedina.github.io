@@ -18,7 +18,6 @@ recipe_site: true
     <a class="rs-card" href="{{ r.url | relative_url }}">
       <h2 class="rs-card-title">{{ r.title }}</h2>
       {%- if r.serves %}<div class="rs-card-meta">Serves {{ r.serves }}</div>{% endif -%}
-      {%- if r.deck %}<p class="rs-card-deck">{{ r.deck }}</p>{% endif -%}
     </a>
     {%- endfor -%}
   </div>
