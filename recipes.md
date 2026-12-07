@@ -1,6 +1,6 @@
 ---
 layout: recipe-site
-title: recipes
+title: bryan eats
 permalink: /recipes/
 recipe_site: true
 ---
