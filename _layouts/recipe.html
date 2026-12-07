@@ -1,0 +1,46 @@
+---
+layout: recipe-site
+---
+
+<article class="rs-recipe">
+  <div class="rs-wrap">
+
+    {% if page.group %}<p class="rs-kicker">{{ page.group }}</p>{% endif %}
+
+    <h1 class="rs-display">{{ page.title }}</h1>
+
+    {% if page.deck %}<p class="rs-deck">{{ page.deck }}</p>{% endif %}
+
+    <div class="rs-meta">
+      {% if page.serves %}<span><b>Serves</b> {{ page.serves }}</span>{% endif %}
+      {% if page.active %}<span><b>Active</b> {{ page.active }}</span>{% endif %}
+      {% if page.total %}<span><b>Total</b> {{ page.total }}</span>{% endif %}
+      {% if page.oven %}<span><b>Oven</b> {{ page.oven }}</span>{% endif %}
+    </div>
+
+    <div class="rs-cols">
+      <aside class="rs-ing">
+        {% for grp in page.ingredients %}
+        <h3>{{ grp.heading }}</h3>
+        <ul>
+          {% for item in grp.items %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+        {% endfor %}
+      </aside>
+
+      <ol class="rs-steps">
+        {% for step in page.steps %}<li>{{ step }}</li>{% endfor %}
+      </ol>
+    </div>
+
+    {% if content != blank %}
+    <div class="rs-notes">
+      <h3>Notes</h3>
+      {{ content }}
+    </div>
+    {% endif %}
+
+    <p class="rs-back-link"><a href="/recipes/">&larr; all recipes</a></p>
+
+  </div>
+</article>

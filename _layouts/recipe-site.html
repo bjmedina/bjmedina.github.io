@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+  {%- include head.html -%}
+
+  <body class="rs-body">
+
+    <header class="rs-header">
+      <div class="rs-header-inner">
+        <a href="/recipes/" class="rs-brand">recipes.</a>
+        <nav class="rs-nav">
+          <a href="/" class="rs-back">&larr; bryan j. medina</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="rs-main">
+      {{ content }}
+    </main>
+
+    <footer class="rs-footer">
+      <div class="rs-footer-inner">
+        <span>&copy; {{ 'now' | date: '%Y' }} bryan j. medina</span>
+        <span><a href="/">back to main site &rarr;</a></span>
+      </div>
+    </footer>
+
+  </body>
+</html>

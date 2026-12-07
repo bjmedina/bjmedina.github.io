@@ -9,41 +9,12 @@ guide: true
 
 <h1 class="sec">Eats</h1>
 
-<details class="eats-section">
-<summary>Recipes</summary>
+<a class="eats-xlink" href="/recipes/">
+  <span class="eats-xlink-label">Recipes &rarr;</span>
+  <span class="eats-xlink-sub">a little cookbook on a separate page</span>
+</a>
 
-{%- for r in site.data.recipes -%}
-<details class="recipe" id="{{ r.slug }}">
-  <summary>
-    <span class="recipe-head">
-      <span class="recipe-title">{{ r.title }}</span>
-      {%- if r.serves %}<span class="recipe-serves">{{ r.serves }}</span>{% endif -%}
-    </span>
-  </summary>
-  <div class="recipe-body">
-    <div class="recipe-ingredients">
-      {%- for grp in r.ingredients -%}
-      <h4 class="ing-heading">{{ grp.heading }}</h4>
-      <ul>
-        {%- for item in grp.items -%}
-        <li>{{ item }}</li>
-        {%- endfor -%}
-      </ul>
-      {%- endfor -%}
-    </div>
-    <ol class="recipe-steps">
-      {%- for step in r.steps -%}
-      <li>{{ step }}</li>
-      {%- endfor -%}
-    </ol>
-  </div>
-</details>
-{%- endfor -%}
-
-</details>
-
-<details class="eats-section">
-<summary>Coffee shops</summary>
+<h3 class="sub">Coffee shops</h3>
 
 <p class="section-note">These either I like a lot, or got me through my Ph.D.</p>
 
@@ -86,27 +57,10 @@ guide: true
 </ul>
 {%- endfor -%}
 
-</details>
-
 </div>
 
 <script>
   document.addEventListener('DOMContentLoaded', function () {
-    // open any ancestor <details> of the anchored element, then scroll to it.
-    if (location.hash) {
-      try {
-        var target = document.querySelector(location.hash);
-        if (target) {
-          var node = target;
-          while (node) {
-            if (node.tagName === 'DETAILS') node.open = true;
-            node = node.parentElement;
-          }
-          target.scrollIntoView({ behavior: 'instant', block: 'start' });
-        }
-      } catch (e) {}
-    }
-
     if (typeof L === 'undefined') return;
     var mapEl = document.getElementById('guide-map');
     if (!mapEl) return;
@@ -142,14 +96,5 @@ guide: true
     } else {
       map.setView([42.37, -71.11], 12);
     }
-
-    // if the map container was initialized while inside a closed <details>,
-    // leaflet measures it as 0×0 and tiles never load. re-size it whenever
-    // any ancestor <details> toggles open.
-    document.querySelectorAll('details').forEach(function (d) {
-      d.addEventListener('toggle', function () {
-        if (d.open) setTimeout(function () { map.invalidateSize(); }, 50);
-      });
-    });
   });
 </script>
