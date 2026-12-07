@@ -215,18 +215,163 @@ h3.sub {
   border-bottom: 1px solid $text-color;
 }
 
-/* section-group header — sits above h3.sub when a page has top-level sections */
-h2.sec-group {
-  font-size: 1.6rem;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  line-height: 1;
-  color: $text-color;
-  margin: 4rem 0 1.25rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 2px solid $text-color;
+/* collapsible top-level section on eats page (and similar) */
+details.eats-section {
+  margin: 4rem 0 0;
+
+  &:first-of-type { margin-top: 1rem; }
+
+  > summary {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1;
+    color: $text-color;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid $text-color;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    user-select: none;
+
+    @include media-query($on-palm) {
+      font-size: 1.3rem;
+    }
+  }
+
+  > summary::-webkit-details-marker { display: none; }
+
+  > summary::after {
+    content: '+';
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: $dim-color;
+    margin-left: 1rem;
+  }
+
+  &[open] > summary::after { content: '−'; }
 }
-h2.sec-group:first-of-type { margin-top: 1rem; }
+
+/* individual recipe card (nested <details> inside the Recipes section) */
+details.recipe {
+  border-bottom: 1px solid $rule-color;
+  padding: 1.25rem 0;
+
+  &:last-of-type { border-bottom: none; }
+
+  > summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    user-select: none;
+
+    @include media-query($on-palm) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.25rem;
+    }
+  }
+
+  > summary::-webkit-details-marker { display: none; }
+
+  .recipe-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    color: $text-color;
+  }
+
+  .recipe-serves {
+    font-size: 0.85rem;
+    color: $dim-color;
+    text-align: right;
+
+    @include media-query($on-palm) { text-align: left; }
+  }
+
+  > summary::before {
+    content: '+';
+    font-size: 1rem;
+    color: $dim-color;
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+
+    @include media-query($on-palm) { display: none; }
+  }
+
+  &[open] > summary::before { content: '−'; }
+}
+
+.recipe-body {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2.5rem;
+  padding: 1.5rem 0 0.5rem;
+
+  @include media-query($on-palm) {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+.recipe-ingredients {
+  h4.ing-heading {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $dim-color;
+    margin: 1.25rem 0 0.5rem;
+
+    &:first-child { margin-top: 0; }
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      padding: 0.15rem 0;
+      color: $text-color;
+    }
+  }
+}
+
+.recipe-steps {
+  margin: 0;
+  padding-left: 1.25rem;
+  counter-reset: step;
+  list-style: none;
+
+  li {
+    counter-increment: step;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin-bottom: 0.75rem;
+    position: relative;
+    padding-left: 1.5rem;
+
+    &::before {
+      content: counter(step);
+      position: absolute;
+      left: -1rem;
+      top: 0;
+      width: 2rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: $dim-color;
+      letter-spacing: 0.05em;
+    }
+  }
+}
 
 /* content-* classes kept for compatibility (pages use them) */
 .content-block { margin-bottom: 1.5rem; }

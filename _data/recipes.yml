@@ -1,0 +1,134 @@
+# recipes. entries render on /eats/ grouped by `group`.
+#
+# fields:
+#   slug         - used as the #anchor; url-safe, lowercase, hyphenated
+#   title        - display name
+#   group        - e.g. "Thanksgiving 2026" (groups entries on the page)
+#   serves       - optional line shown under the title
+#   ingredients  - list of {heading, items[]}
+#   steps        - list of strings (ordered)
+
+- slug: miso-glazed-tofu
+  title: Miso-glazed tofu
+  group: Thanksgiving 2026
+  serves: 3 blocks · enough for ~11 as part of a spread
+  ingredients:
+    - heading: tofu
+      items:
+        - 3 blocks firm or extra firm tofu, cut into 3/4-inch slabs
+        - 3/4 tsp salt
+    - heading: glaze
+      items:
+        - 3/4 cup soy sauce
+        - 3/4 cup brown sugar
+        - 6 tbsp white miso
+        - 4 tbsp lemon juice
+    - heading: finish
+      items:
+        - sesame seeds
+        - green onions, sliced
+        - seaweed
+  steps:
+    - cut the slabs, salt both sides, lay them on paper towels, cover with more towels, weight them down. 30 min.
+    - "glaze: whisk everything in a small pot til the miso dissolves. simmer gentle 5 to 8 min til it coats a spoon. off heat. it thickens more as it cools."
+    - preheat the oven to 425. foil line two sheet pans and OIL them. this glaze welds itself to bare metal.
+    - slabs on with space between. brush generously.
+    - 15 min, brush again, 10 to 15 more.
+    - don't flip them. brown sugar face down on a hot pan scorches, and glazed slabs tear when you turn them.
+    - platter, brush with what's left, then sesame seeds, sliced green onions and seaweed over the top.
+
+- slug: gochujang-braised-tofu
+  title: Gochujang-braised tofu
+  group: Thanksgiving 2026
+  serves: 3 blocks
+  ingredients:
+    - heading: tofu
+      items:
+        - 3 blocks firm tofu, 1/2-inch slabs
+        - neutral oil for searing
+    - heading: sauce
+      items:
+        - 4 1/2 tbsp gochujang
+        - 4 tbsp soy sauce
+        - 3 tbsp brown sugar
+        - 6 cloves garlic, minced
+        - 1 1/2 tbsp ginger, grated
+        - 1 1/2 tbsp toasted sesame oil
+        - 1 1/4 cups water
+    - heading: finish
+      items:
+        - 5 to 6 scallions, sliced
+        - chili onion crunch
+  steps:
+    - preheat the oven to 350. blot the slabs really dry.
+    - pan fry the tofu slabs in neutral oil until golden brown on both sides. batches, don't crowd.
+    - whisk the sauce together. taste it before it goes in.
+    - all the tofu into a wide dish, laid flat. one piece overlapping is fine, just swap it to the bottom halfway through.
+    - sauce over. should come about halfway up them, not cover them.
+    - cover tightly with foil and bake at 350 for 20 min.
+    - done when the sauce is glossy and clings to a spoon instead of running off.
+
+- slug: baked-mac-and-cheese
+  title: Baked mac & cheese
+  group: Thanksgiving 2026
+  serves: serves ~11
+  ingredients:
+    - heading: pasta & sauce
+      items:
+        - 1.5 lb elbow macaroni
+        - 6 tbsp butter
+        - 6 tbsp flour
+        - 3 cups whole milk
+        - 1 1/2 cups heavy cream
+        - 6 cups sharp cheddar, shredded
+        - 3 cups gruyere, shredded
+        - salt, pepper
+    - heading: topping
+      items:
+        - 2 1/4 cups panko
+        - 6 tbsp butter, melted
+        - 3/4 cup parmesan
+        - 1/2 tsp smoked paprika
+  steps:
+    - preheat the oven to 350. shred the cheese yourself. pre-shredded is coated in starch and won't melt right. it takes a solid 15 min, budget for it.
+    - boil the pasta in lightly salted water, lighter than normal since the sauce is salty. pull it 2 MINUTES UNDER, it finishes in the oven.
+    - melt the butter, whisk in the flour, cook 1 to 2 min. should smell nutty, no color.
+    - milk in slowly, whisking hard, then the cream. cook about 5 min til it coats a spoon.
+    - OFF THE HEAT. cheese a handful at a time, each one melted before the next. added over heat it goes grainy and oily and there's no fixing it.
+    - season more than feels right. the pasta flattens it out.
+    - fold in the pasta. it'll look loose, that's correct, it keeps drinking.
+    - into a buttered 4 to 5 qt dish.
+    - topping mixed in its own bowl, spread over.
+    - 350 for 25 to 30 min. rest 10.
+
+- slug: kale-salad-warm-cranberry-vinaigrette
+  title: Kale salad with warm cranberry vinaigrette
+  group: Thanksgiving 2026
+  serves: serves ~11 as a side
+  ingredients:
+    - heading: kale
+      items:
+        - 3 bunches kale, sliced thin
+        - 2 1/2 tbsp olive oil + pinch of salt, for massaging
+    - heading: warm vinaigrette
+      items:
+        - 5 tbsp olive oil
+        - 3 shallots, thin sliced
+        - 5 cloves garlic, chopped
+        - 2 1/2 cups dried cranberries
+        - 5 tbsp red wine vinegar
+        - 5 tsp honey
+        - juice and zest of 1 1/2 lemons
+        - salt and pepper, to taste
+    - heading: finish
+      items:
+        - 3/4 cup sliced almonds, toasted
+        - feta, crumbled
+  steps:
+    - toast the almonds in a dry pan, 3 to 4 min, shaking. don't walk away, they go from tan to burnt fast.
+    - massage the kale with the olive oil and salt. actually work it with your hands a minute or two til it darkens and shrinks. this is what makes it tender.
+    - heat the 5 tbsp oil, soften the shallots and garlic 2 to 3 min. don't let the garlic brown, there's a lot of it and it turns bitter.
+    - cranberries in, warm through a minute, they plump.
+    - off the heat. vinegar, honey, lemon juice and zest, salt, pepper. season to taste.
+    - pour over the kale WHILE WARM and toss. the heat wilts it just enough.
+    - mix the feta in, almonds over the top.
