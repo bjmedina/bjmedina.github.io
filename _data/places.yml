@@ -208,6 +208,13 @@
   lat: 42.3602168
   lon: -71.11006
 
+- name: Broadsheet Coffee Roasters
+  type: cafe
+  city: Cambridge
+  neighborhood: Agassiz
+  lat: 42.3826
+  lon: -71.1157
+
 - name: ONGGI
   type: cafe
   city: Portland, ME
