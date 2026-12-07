@@ -7,8 +7,7 @@ recipe_site: true
 
 <div class="rs-wrap rs-index">
 
-  <p class="rs-kicker">a little cookbook</p>
-  <h1 class="rs-display rs-index-display">What I've been cooking.</h1>
+  <h1 class="rs-display rs-index-display">What Bryan has been cooking</h1>
   <p class="rs-deck">Recipes I write up when friends ask for them. Scaled to four people.</p>
 
   {%- assign recipes = site.recipes | sort: "order" -%}
