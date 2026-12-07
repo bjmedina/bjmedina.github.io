@@ -55,7 +55,7 @@ guide: true
 
 </details>
 
-<details class="eats-section" open>
+<details class="eats-section">
 <summary>Recipes</summary>
 
 {%- for r in site.data.recipes -%}
