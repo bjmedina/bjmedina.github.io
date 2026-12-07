@@ -61,8 +61,10 @@ guide: true
 {%- for r in site.data.recipes -%}
 <details class="recipe" id="{{ r.slug }}">
   <summary>
-    <span class="recipe-title">{{ r.title }}</span>
-    {%- if r.serves %}<span class="recipe-serves">{{ r.serves }}</span>{% endif -%}
+    <span class="recipe-head">
+      <span class="recipe-title">{{ r.title }}</span>
+      {%- if r.serves %}<span class="recipe-serves">{{ r.serves }}</span>{% endif -%}
+    </span>
   </summary>
   <div class="recipe-body">
     <div class="recipe-ingredients">
