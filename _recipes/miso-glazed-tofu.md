@@ -2,7 +2,7 @@
 title: Miso-glazed tofu
 group: Thanksgiving 2026
 order: 1
-serves: 4 as part of a spread
+serves: 4
 active: 20 min
 total: 1 hr
 oven: 425°F

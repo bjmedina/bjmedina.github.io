@@ -2,7 +2,7 @@
 title: Kale salad with warm cranberry vinaigrette
 group: Thanksgiving 2026
 order: 4
-serves: 4 as a side
+serves: 4
 active: 20 min
 total: 20 min
 deck: Massaged kale with a warm shallot-and-cranberry vinaigrette that wilts the leaves just enough. Sliced almonds and feta to finish.

@@ -2,7 +2,7 @@
 title: Baked mac & cheese
 group: Thanksgiving 2026
 order: 3
-serves: 4 as a side
+serves: 4
 active: 30 min
 total: 1 hr 15 min
 oven: 350°F
