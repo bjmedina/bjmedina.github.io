@@ -215,6 +215,19 @@ h3.sub {
   border-bottom: 1px solid $text-color;
 }
 
+/* section-group header — sits above h3.sub when a page has top-level sections */
+h2.sec-group {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1;
+  color: $text-color;
+  margin: 4rem 0 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid $text-color;
+}
+h2.sec-group:first-of-type { margin-top: 1rem; }
+
 /* content-* classes kept for compatibility (pages use them) */
 .content-block { margin-bottom: 1.5rem; }
 .content-narrow { max-width: 42rem; }
@@ -631,6 +644,17 @@ ul.guide-list {
     gap: 1rem;
     flex-wrap: wrap;
     padding: 0;
+  }
+
+  .footer-links {
+    display: inline-flex;
+    gap: 1rem;
+
+    a {
+      color: $dim-color;
+      border-bottom: 1px solid transparent;
+      &:hover { color: $text-color; border-bottom-color: $text-color; }
+    }
   }
 }
 
