@@ -58,18 +58,7 @@ guide: true
 <details class="eats-section" open>
 <summary>Recipes</summary>
 
-{%- assign groups = "" -%}
 {%- for r in site.data.recipes -%}
-  {%- unless groups contains r.group -%}
-    {%- assign groups = groups | append: r.group | append: "|" -%}
-  {%- endunless -%}
-{%- endfor -%}
-{%- assign groups = groups | split: "|" -%}
-
-{%- for group in groups -%}
-<h3 class="sub">{{ group }}</h3>
-{%- for r in site.data.recipes -%}
-  {%- if r.group == group -%}
 <details class="recipe" id="{{ r.slug }}">
   <summary>
     <span class="recipe-title">{{ r.title }}</span>
@@ -93,8 +82,6 @@ guide: true
     </ol>
   </div>
 </details>
-  {%- endif -%}
-{%- endfor -%}
 {%- endfor -%}
 
 </details>
