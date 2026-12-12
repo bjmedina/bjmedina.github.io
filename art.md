@@ -58,28 +58,4 @@ permalink: /art/
   {%- endif -%}
 </section>
 
-<section id="radio" class="art-section">
-  <h3 class="sub">Radio · Brain Waves on WMBR</h3>
-  <ul class="art-list">
-    {%- for post in site.categories.music -%}
-    <li>
-      <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-      <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
-    </li>
-    {%- endfor -%}
-  </ul>
-</section>
-
-<section id="writing" class="art-section">
-  <h3 class="sub">Writing</h3>
-  <ul class="art-list">
-    {%- for post in site.categories.Personal -%}
-    <li>
-      <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-      <span class="art-date">{{ post.date | date: "%b %-d, %Y" | downcase }}</span>
-    </li>
-    {%- endfor -%}
-  </ul>
-</section>
-
 </div>
