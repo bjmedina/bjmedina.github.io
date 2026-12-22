@@ -12,7 +12,7 @@ memory: true
 
 <div class="content-narrow content-block">
   <h3 class="sub">GTA 7</h3>
-  <p><a href="/grand-theft-gardens/">Play</a></p>
+  <p><a href="/gta7/">Play</a></p>
 </div>
 
 <div class="content-narrow content-block">
