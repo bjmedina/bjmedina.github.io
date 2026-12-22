@@ -11,6 +11,11 @@ memory: true
 <h1 class="sec">Fun</h1>
 
 <div class="content-narrow content-block">
+  <h3 class="sub">GTA 7</h3>
+  <p><a href="/grand-theft-gardens/">Play</a></p>
+</div>
+
+<div class="content-narrow content-block">
   <h3 class="sub">Sequence memory</h3>
   <div class="memory-game" id="simon-container"></div>
 </div>
